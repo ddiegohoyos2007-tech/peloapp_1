@@ -1,0 +1,31 @@
+{
+  "_como_editar": "Cambia solo el texto entre comillas a la derecha de 'formal' o 'urbano'. No borres comas ni llaves. Formas: ovalada, redonda, cuadrada, alargada. Pelo: lacio, ondulado, rizado, crespo.",
+
+  "ovalada": {
+    "lacio":    { "formal": "Clásico con raya al costado y degradado bajo", "urbano": "Mid fade con copete texturizado" },
+    "ondulado": { "formal": "Ondas peinadas al costado con taper bajo",      "urbano": "Taper fade con ondas arriba" },
+    "rizado":   { "formal": "Rizos cortos arriba con taper bajo",            "urbano": "Mid fade con rizos arriba" },
+    "crespo":   { "formal": "Afro corto parejo con taper bajo",              "urbano": "Burst fade con afro" }
+  },
+
+  "redonda": {
+    "lacio":    { "formal": "Pompadour clásico con lados cortos",            "urbano": "High fade con copete (quiff)" },
+    "ondulado": { "formal": "Peinado hacia atrás con degradado medio",       "urbano": "High fade con ondas y volumen arriba" },
+    "rizado":   { "formal": "Rizos con volumen arriba y taper medio",        "urbano": "High fade con rizos arriba" },
+    "crespo":   { "formal": "Afro alto con taper medio",                     "urbano": "High top fade" }
+  },
+
+  "cuadrada": {
+    "lacio":    { "formal": "Crew cut con degradado bajo",                   "urbano": "French crop con mid fade" },
+    "ondulado": { "formal": "Raya al costado texturizada con taper",         "urbano": "Texturizado desordenado con low fade" },
+    "rizado":   { "formal": "Rizos cortos con taper clásico",                "urbano": "Rizos texturizados con drop fade" },
+    "crespo":   { "formal": "Afro corto con contorno marcado",               "urbano": "Buzz cut con skin fade" }
+  },
+
+  "alargada": {
+    "lacio":    { "formal": "Raya al costado con lados a tijera",            "urbano": "French crop con flequillo y low fade" },
+    "ondulado": { "formal": "Ondas medianas al costado con lados a tijera",  "urbano": "Flequillo ondulado hacia adelante con taper bajo" },
+    "rizado":   { "formal": "Rizos medianos con lados a tijera",             "urbano": "Rizos con flequillo y low fade" },
+    "crespo":   { "formal": "Afro redondeado con taper bajo",                "urbano": "Twists cortos con taper bajo" }
+  }
+}

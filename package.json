@@ -1,0 +1,26 @@
+{
+  "name": "mi-corte",
+  "version": "1.0.0",
+  "description": "Recomienda un corte de pelo de hombre según la forma de la cara. Todo en el navegador.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ddiegohoyos2007-tech/peloapp_1.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ddiegohoyos2007-tech/peloapp_1/issues"
+  },
+  "homepage": "https://github.com/ddiegohoyos2007-tech/peloapp_1#readme",
+  "devDependencies": {
+    "vite": "^5.4.21"
+  },
+  "dependencies": {
+    "@mediapipe/tasks-vision": "1.2.3"
+  },
+  "private": true,
+  "type": "module"
+}
